@@ -28,7 +28,7 @@ int main(void) {
         printf("La suma es: %d \n", num1 + num2);
     }
     else{
-        printf("La resta es: %d \n", num1 - num2);   
+         printf("La resta es: %d \n", num1 - num2);   
     }
 
 
