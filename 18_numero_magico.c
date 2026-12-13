@@ -1,6 +1,7 @@
 #include <stdio.h>
 /*Este programa es un juego de adivinar un número secreto (24) en un máximo de 10 intentos, 
 indicando en cada intento fallido si el número mágico es menor o mayor que el ingresado.*/
+
 int main(void) {
     int num, num_magico;
     num_magico = 24;
